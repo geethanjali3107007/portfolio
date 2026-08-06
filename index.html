@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geethanjali | Data Science Portfolio</title>
+    <style>
+        /* --- Global Styles --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .portfolio-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* --- Header Section --- */
+        .header {
+            text-align: center;
+            padding: 30px 20px 20px;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #ffffff;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            letter-spacing: 0.5px;
+        }
+
+        .header p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* --- Navigation Tabs --- */
+        .tab-buttons {
+            display: flex;
+            background-color: #eef2f5;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 14px 10px;
+            border: none;
+            background: transparent;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #555;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn:hover {
+            background-color: #e2e8f0;
+            color: #1e3c72;
+        }
+
+        .tab-btn.active {
+            background-color: #ffffff;
+            color: #1e3c72;
+            border-bottom: 3px solid #1e3c72;
+        }
+
+        /* --- Content Area --- */
+        .tab-content {
+            padding: 30px;
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #eef2f5;
+            padding-bottom: 5px;
+        }
+
+        /* --- Lists & Cards Formatting --- */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .card-item h3 {
+            font-size: 1rem;
+            color: #2a5298;
+            margin-bottom: 6px;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            background: #e0e7ff;
+            color: #3730a3;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 600px) {
+            .tab-buttons {
+                flex-direction: column;
+            }
+            .tab-btn {
+                border-bottom: 1px solid #ddd;
+            }
+            .tab-btn.active {
+                border-bottom: none;
+                border-left: 4px solid #1e3c72;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portfolio-card">
+        <!-- Header Section -->
+        <header class="header">
+            <!-- Replace src with your image file/URL -->
+            <img src="https://via.placeholder.com/150" alt="Geethanjali Profile" class="profile-img">
+            <h1>Geethanjali</h1>
+            <p>Data Science Student & Aspiring Analytics Professional</p>
+        </header>
+
+        <!-- Tab Navigation -->
+        <nav class="tab-buttons">
+            <button class="tab-btn active" onclick="switchTab(event, 'hobbies')">Hobbies</button>
+            <button class="tab-btn" onclick="switchTab(event, 'skills')">Skills</button>
+            <button class="tab-btn" onclick="switchTab(event, 'projects')">Projects</button>
+            <button class="tab-btn" onclick="switchTab(event, 'about')">About Me</button>
+        </nav>
+
+        <!-- Tab 1: Hobbies -->
+        <section id="hobbies" class="tab-content active">
+            <h2>Personal Hobbies & Interests</h2>
+            <div class="grid-container">
+                <div class="card-item">
+                    <h3>🧩 Solving Puzzles</h3>
+                    <p>Enjoy logic games, Sudoku, and chess to keep problem-solving skills sharp.</p>
+                </div>
+                <div class="card-item">
+                    <h3>📚 Tech Reading</h3>
+                    <p>Exploring tech blogs, articles on modern AI, and data analytics case studies.</p>
+                </div>
+                <div class="card-item">
+                    <h3>🎨 Digital Sketching</h3>
+                    <p>Expressing creativity through basic graphic vector art and visual design.</p>
+                </div>
+                <div class="card-item">
+                    <h3>🎧 Music & Podcasts</h3>
+                    <p>Listening to instrumental tracks and podcasts about technology and science.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab 2: Skills -->
+        <section id="skills" class="tab-content">
+            <h2>Data Science Skills</h2>
+            <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">R Programming</span>
+                <span class="tag">SQL / Relational Databases</span>
+                <span class="tag">Pandas & NumPy</span>
+                <span class="tag">Data Visualization (Matplotlib / Seaborn)</span>
+                <span class="tag">Exploratory Data Analysis (EDA)</span>
+                <span class="tag">Basic Machine Learning (Scikit-Learn)</span>
+                <span class="tag">Power BI / Tableau</span>
+                <span class="tag">Git & GitHub</span>
+            </div>
+        </section>
+
+        <!-- Tab 3: Projects -->
+        <section id="projects" class="tab-content">
+            <h2>Data Science Projects</h2>
+            <div class="grid-container">
+                <div class="card-item">
+                    <h3>1. Exploratory Data Analysis on Customer Churn</h3>
+                    <p>Analyzed customer datasets using Python and Pandas to identify key factors leading to user churn, presenting results with Seaborn visual plots.</p>
+                </div>
+                <div class="card-item">
+                    <h3>2. House Price Prediction Model</h3>
+                    <p>Built a Linear Regression model using Scikit-Learn to predict real estate prices based on property features and location data.</p>
+                </div>
+                <div class="card-item">
+                    <h3>3. Interactive Sales Dashboard</h3>
+                    <p>Created a Power BI dashboard showcasing regional sales metrics, profit distributions, and trend analysis over time.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab 4: About Me -->
+        <section id="about" class="tab-content">
+            <h2>About Me</h2>
+            <p>Hello! I'm <strong>Geethanjali</strong>, an enthusiastic undergraduate student passionate about data science, machine learning, and quantitative problem-solving.</p>
+            <br>
+            <p>Currently, I am building a strong foundation in statistics, data wrangling, and programming. I enjoy translating raw data into meaningful insights and am constantly looking to learn new frameworks, work on open-source datasets, and build data-driven solutions.</p>
+        </section>
+    </div>
+
+    <!-- JavaScript for Tab Switching -->
+    <script>
+        function switchTab(event, tabId) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Deactivate all tab buttons
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(button => button.classList.remove('active'));
+
+            // Show current tab and activate button
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
